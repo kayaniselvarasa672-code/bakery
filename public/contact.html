@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact Baker Best | Visit &amp; Message</title>
+  <meta name="description" content="Reach Baker Best: send us a note, call, or visit our Portland bakery. See hours, map, and contact form.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;600&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header" role="banner">
+    <div class="site-header__inner">
+      <div class="brand">
+        <span class="brand__mark" aria-hidden="true">BB</span>
+        <div class="brand__text">
+          <strong>Baker Best</strong>
+          <span class="brand__tagline">Small Batch Bakery</span>
+        </div>
+      </div>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="primary-navigation">
+        <span class="sr-only">Toggle navigation</span>
+        ☰
+      </button>
+      <nav aria-label="Primary" role="navigation">
+        <ul class="nav__list" id="primary-navigation" aria-hidden="true">
+          <li><a class="nav__link" href="index.html">Home</a></li>
+          <li><a class="nav__link" href="about.html">About</a></li>
+          <li><a class="nav__link" href="menu.html">Menu</a></li>
+          <li><a class="nav__link" href="order.html">Order Online</a></li>
+          <li><a class="nav__link" href="gallery.html">Gallery</a></li>
+          <li><a class="nav__link" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="section">
+      <p class="badge">Visit us</p>
+      <h1>We love walk-ins &amp; warm emails</h1>
+      <p>Reach out with custom cake ideas, wholesale questions, or just to say vanakkam. Scroll for the Jaffna map, hours, and our contact form.</p>
+    </section>
+
+    <section class="section">
+      <div class="contact-panel">
+        <article class="contact-card">
+          <h2>Bakery hours</h2>
+          <p><strong>Weekdays</strong> · 7:00 a.m. – 7:00 p.m.</p>
+          <p><strong>Weekends</strong> · 8:00 a.m. – 5:00 p.m.</p>
+          <div class="contact-links">
+            <a href="tel:+94712223344">Call +94 71 222 3344</a>
+            <a href="mailto:hello@bakerbest.lk">hello@bakerbest.lk</a>
+            <a href="https://www.instagram.com/bakerbest" rel="noopener">Instagram @bakerbest</a>
+            <a href="https://www.facebook.com" rel="noopener">Facebook</a>
+          </div>
+        </article>
+        <article class="contact-card">
+          <h2>Find us</h2>
+          <p>215 Point Pedro Road<br>Jaffna 40000, Sri Lanka</p>
+          <iframe class="map" title="Map to Baker Best" loading="lazy" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3951.676972257377!2d80.00813517592842!3d9.66829479039345!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3afe547ddda72fb7%3A0x9b375008651675ea!2sPoint%20Pedro%20Rd%2C%20Jaffna!5e0!3m2!1sen!2slk!4v1700000000001!5m2!1sen!2slk"></iframe>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="contact-form-heading">
+      <h2 id="contact-form-heading">Send us a note</h2>
+      <form class="contact-form card" id="contact-form" method="POST" action="../backend/contact.php" novalidate>
+        <div class="form-group">
+          <label for="contact_name">Name *</label>
+          <input type="text" id="contact_name" name="name" data-required="true" data-label="Name" autocomplete="name">
+        </div>
+        <div class="form-group">
+          <label for="contact_email">Email *</label>
+          <input type="email" id="contact_email" name="email" data-required="true" data-label="Email" autocomplete="email">
+        </div>
+        <div class="form-group">
+          <label for="contact_message">Message *</label>
+          <textarea id="contact_message" name="message" data-required="true" data-label="Message" placeholder="Tell us how we can help"></textarea>
+        </div>
+        <div class="form-feedback" role="status" aria-live="polite"></div>
+        <button class="btn btn--primary" type="submit">Send message</button>
+        <p class="small-print">We respond within 1 business day. For urgent orders, please call.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <div class="footer-meta">
+        <strong>Baker Best</strong>
+        <p>215 Point Pedro Road, Jaffna 40000, Sri Lanka</p>
+        <a href="mailto:hello@bakerbest.lk">hello@bakerbest.lk</a>
+        <a href="tel:+94712223344">+94 71 222 3344</a>
+      </div>
+      <div class="social-links" aria-label="Social media links">
+        <a href="https://www.instagram.com" rel="noopener">Instagram</a>
+        <a href="https://www.facebook.com" rel="noopener">Facebook</a>
+        <a href="https://www.pinterest.com" rel="noopener">Pinterest</a>
+      </div>
+      <p>Open daily • 7a – 7p weekdays • 8a – 5p weekends</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+
+</html>
+

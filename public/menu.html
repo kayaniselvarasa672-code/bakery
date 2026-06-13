@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Baker Best Menu | Bread, Pastries, Cakes &amp; Drinks</title>
+  <meta name="description" content="Explore the Baker Best menu: sourdough bread, laminated pastries, custom cakes, and seasonal drinks. Filter and search to find your favorite.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;600&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header" role="banner">
+    <div class="site-header__inner">
+      <div class="brand">
+        <span class="brand__mark" aria-hidden="true">BB</span>
+        <div class="brand__text">
+          <strong>Baker Best</strong>
+          <span class="brand__tagline">Small Batch Bakery</span>
+        </div>
+      </div>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="primary-navigation">
+        <span class="sr-only">Toggle navigation</span>
+        ☰
+      </button>
+      <nav aria-label="Primary" role="navigation">
+        <ul class="nav__list" id="primary-navigation" aria-hidden="true">
+          <li><a class="nav__link" href="index.html">Home</a></li>
+          <li><a class="nav__link" href="about.html">About</a></li>
+          <li><a class="nav__link" href="menu.html">Menu</a></li>
+          <li><a class="nav__link" href="order.html">Order Online</a></li>
+          <li><a class="nav__link" href="gallery.html">Gallery</a></li>
+          <li><a class="nav__link" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="section">
+      <p class="badge">Menu</p>
+      <h1>Heritage grains, butter, and cozy cups</h1>
+      <p>All items are made daily. Many can be ordered vegan or gluten-aware—just ask!</p>
+      <div class="menu-filters" role="toolbar" aria-label="Filter menu">
+        <button class="filter-btn" data-filter="all" aria-pressed="true">All</button>
+        <button class="filter-btn" data-filter="bread" aria-pressed="false">Bread</button>
+        <button class="filter-btn" data-filter="pastry" aria-pressed="false">Pastries</button>
+        <button class="filter-btn" data-filter="cake" aria-pressed="false">Cakes</button>
+        <button class="filter-btn" data-filter="drink" aria-pressed="false">Drinks</button>
+      </div>
+      <label for="menu-search">Search menu</label>
+      <input id="menu-search" type="search" aria-describedby="menu-helper" placeholder="e.g., croissant, latte">
+      <small id="menu-helper">Start typing to filter items.</small>
+    </section>
+
+    <section class="section" aria-labelledby="menu-grid-heading">
+      <h2 id="menu-grid-heading" class="sr-only">Menu items</h2>
+      <div class="menu-grid" id="menu-grid">
+        <article class="menu-item" data-category="bread">
+          <img src="https://images.unsplash.com/photo-1514996937319-344454492b37?auto=format&fit=crop&w=500&q=80" alt="Hearth sourdough" loading="lazy">
+          <h3 class="menu-item__title">Hearth sourdough</h3>
+          <p>72-hour fermented loaf with toasted sesame seeds.</p>
+          <strong class="menu-item__price">$8.50</strong>
+        </article>
+        <article class="menu-item" data-category="bread">
+          <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=500&q=80" alt="Olive fougasse" loading="lazy">
+          <h3 class="menu-item__title">Olive fougasse</h3>
+          <p>French-style bread with Castelvetrano olives and rosemary.</p>
+          <strong class="menu-item__price">$6.50</strong>
+        </article>
+        <article class="menu-item" data-category="pastry">
+          <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=500&q=80" alt="Croissant" loading="lazy">
+          <h3 class="menu-item__title">Butter croissant</h3>
+          <p>Laminate with cultured butter, flaky layers, light honey glaze.</p>
+          <strong class="menu-item__price">$4.25</strong>
+        </article>
+        <article class="menu-item" data-category="pastry">
+          <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=500&q=80" alt="Morning bun" loading="lazy">
+          <h3 class="menu-item__title">Cinnamon morning bun</h3>
+          <p>Dark caramel, brown sugar crumble, blood orange zest.</p>
+          <strong class="menu-item__price">$4.75</strong>
+        </article>
+        <article class="menu-item" data-category="cake">
+          <img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?auto=format&fit=crop&w=500&q=80" alt="Layer cake" loading="lazy">
+          <h3 class="menu-item__title">Salted caramel latte cake</h3>
+          <p>6-inch serves 8 • espresso sponge, caramel mascarpone, praline crumb.</p>
+          <strong class="menu-item__price">$42.00</strong>
+        </article>
+        <article class="menu-item" data-category="cake">
+          <img src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?auto=format&fit=crop&w=500&q=80" alt="Floral cake" loading="lazy">
+          <h3 class="menu-item__title">Floral chiffon cake</h3>
+          <p>Yuzu chiffon, berry curd, whipped mascarpone, edible petals.</p>
+          <strong class="menu-item__price">$48.00</strong>
+        </article>
+        <article class="menu-item" data-category="drink">
+          <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=500&q=80" alt="Latte" loading="lazy">
+          <h3 class="menu-item__title">Cardamom latte</h3>
+          <p>Single-origin espresso, house cardamom syrup, oat or dairy milk.</p>
+          <strong class="menu-item__price">$5.00</strong>
+        </article>
+        <article class="menu-item" data-category="drink">
+          <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=500&q=80" alt="Herbal tea" loading="lazy">
+          <h3 class="menu-item__title">Cedar chai</h3>
+          <p>Brewed with cedar tips, ginger, peppercorn, local honey.</p>
+          <strong class="menu-item__price">$4.25</strong>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <div class="footer-meta">
+        <strong>Baker Best</strong>
+        <p>215 Point Pedro Road, Jaffna 40000, Sri Lanka</p>
+        <a href="mailto:hello@bakerbest.lk">hello@bakerbest.lk</a>
+        <a href="tel:+94712223344">+94 71 222 3344</a>
+      </div>
+      <div class="social-links" aria-label="Social media links">
+        <a href="https://www.instagram.com" rel="noopener">Instagram</a>
+        <a href="https://www.facebook.com" rel="noopener">Facebook</a>
+        <a href="https://www.pinterest.com" rel="noopener">Pinterest</a>
+      </div>
+      <p>Open daily • 7a – 7p weekdays • 8a – 5p weekends</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+
+</html>
+

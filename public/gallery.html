@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gallery | Baker Best</title>
+  <meta name="description" content="Browse Baker Best’s seasonal gallery featuring sourdough, pastries, cakes, and cozy café moments.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;600&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header" role="banner">
+    <div class="site-header__inner">
+      <div class="brand">
+        <span class="brand__mark" aria-hidden="true">BB</span>
+        <div class="brand__text">
+          <strong>Baker Best</strong>
+          <span class="brand__tagline">Small Batch Bakery</span>
+        </div>
+      </div>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="primary-navigation">
+        <span class="sr-only">Toggle navigation</span>
+        ☰
+      </button>
+      <nav aria-label="Primary" role="navigation">
+        <ul class="nav__list" id="primary-navigation" aria-hidden="true">
+          <li><a class="nav__link" href="index.html">Home</a></li>
+          <li><a class="nav__link" href="about.html">About</a></li>
+          <li><a class="nav__link" href="menu.html">Menu</a></li>
+          <li><a class="nav__link" href="order.html">Order Online</a></li>
+          <li><a class="nav__link" href="gallery.html">Gallery</a></li>
+          <li><a class="nav__link" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="section">
+      <p class="badge">Gallery</p>
+      <h1>Moments from the hearth</h1>
+      <p>Tap or press enter on any photo to open the lightbox. All images include descriptive alt text for screen-reader friends.</p>
+    </section>
+
+    <section class="section" aria-labelledby="gallery-heading">
+      <h2 id="gallery-heading" class="sr-only">Baker Best photo gallery</h2>
+      <div class="gallery-grid" data-gallery>
+        <img src="https://images.unsplash.com/photo-1515003197210-e0cd71810b5f?auto=format&fit=crop&w=600&q=80" data-large="https://images.unsplash.com/photo-1515003197210-e0cd71810b5f?auto=format&fit=crop&w=1400&q=80" alt="Fresh sourdough loaves stacked on wooden board" loading="lazy">
+        <img src="https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?auto=format&fit=crop&w=600&q=80" data-large="https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?auto=format&fit=crop&w=1400&q=80" alt="Hands sprinkling flour over dough in sunlit kitchen" loading="lazy">
+        <img src="https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?auto=format&fit=crop&w=600&q=80" data-large="https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?auto=format&fit=crop&w=1400&q=80" alt="Pastry chef finishing croissants with sugar glaze" loading="lazy">
+        <img src="https://images.unsplash.com/photo-1481391032119-d89fee407e44?auto=format&fit=crop&w=600&q=80" data-large="https://images.unsplash.com/photo-1481391032119-d89fee407e44?auto=format&fit=crop&w=1400&q=80" alt="Colorful fruit tart with edible flowers" loading="lazy">
+        <img src="https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?auto=format&fit=crop&w=600&q=80" data-large="https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?auto=format&fit=crop&w=1400&q=80" alt="Barista pouring latte art in ceramic mug" loading="lazy">
+        <img src="https://images.unsplash.com/photo-1504753793650-d4a2b783c15e?auto=format&fit=crop&w=600&q=80" data-large="https://images.unsplash.com/photo-1504753793650-d4a2b783c15e?auto=format&fit=crop&w=1400&q=80" alt="Cake display with dried citrus topping" loading="lazy">
+        <img src="https://images.unsplash.com/photo-1430163393927-3dab9af7ea38?auto=format&fit=crop&w=600&q=80" data-large="https://images.unsplash.com/photo-1430163393927-3dab9af7ea38?auto=format&fit=crop&w=1400&q=80" alt="Rustic table setup with bread, cheese, and jam" loading="lazy">
+        <img src="https://images.unsplash.com/photo-1514514679393-3e14c099f113?auto=format&fit=crop&w=600&q=80" data-large="https://images.unsplash.com/photo-1514514679393-3e14c099f113?auto=format&fit=crop&w=1400&q=80" alt="Morning sun streaming into bakery café interior" loading="lazy">
+      </div>
+    </section>
+  </main>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="lightbox__content">
+      <button class="btn btn--secondary" type="button" aria-label="Close gallery">Close</button>
+      <img src="" alt="Expanded gallery item">
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <div class="footer-meta">
+        <strong>Baker Best</strong>
+        <p>215 Point Pedro Road, Jaffna 40000, Sri Lanka</p>
+        <a href="mailto:hello@bakerbest.lk">hello@bakerbest.lk</a>
+        <a href="tel:+94712223344">+94 71 222 3344</a>
+      </div>
+      <div class="social-links" aria-label="Social media links">
+        <a href="https://www.instagram.com" rel="noopener">Instagram</a>
+        <a href="https://www.facebook.com" rel="noopener">Facebook</a>
+        <a href="https://www.pinterest.com" rel="noopener">Pinterest</a>
+      </div>
+      <p>Open daily • 7a – 7p weekdays • 8a – 5p weekends</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+
+</html>
+
